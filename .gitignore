@@ -1,0 +1,5 @@
+.env
+*.env
+*oauth*token*.json
+*.key
+*.pem

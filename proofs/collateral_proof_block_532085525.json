@@ -1,0 +1,75 @@
+{
+  "block_number": 532085525,
+  "block_timestamp_utc": "2026-12-10T15:27:56+00:00",
+  "chain_id": 42161,
+  "collateral_token": {
+    "address": "0x984929d8583ffEDC417F344db45870CcbdeC786D",
+    "decimals": 6,
+    "symbol": "vEGF",
+    "total_supply_human": 11.640582,
+    "total_supply_raw": "11640582"
+  },
+  "external_margin_equity": {
+    "assets": [
+      "USDC",
+      "BTC",
+      "ETH"
+    ],
+    "breakdown": {
+      "BTC": {
+        "native": "0.02340189",
+        "usd": "1110.7774953981"
+      },
+      "ETH": {
+        "native": "0.0038",
+        "usd": "5.522996"
+      },
+      "USDC": {
+        "native": "0.57",
+        "usd": "0.57"
+      }
+    },
+    "computed_external_assets_human": "$1,116.87 USD",
+    "computed_external_assets_raw": "1116870491",
+    "error": null,
+    "total_equity_usd": "1116.8704913981",
+    "unit": "USDC_6"
+  },
+  "generated_at_utc": "2026-12-10T15:28:02.000979+00:00",
+  "morpho_blue": {
+    "contract": "0x6c247b1F6182318877311737BaC0844bAa518F5e",
+    "market_id": "0x0ac6ccef4d39ec5e69b2bb614005cf4cfbf5782515478da48f0fca8bc2a6eeaa",
+    "market_state_raw": {
+      "fee": "0",
+      "lastUpdate": 1795377491,
+      "totalBorrowAssets": "0",
+      "totalBorrowShares": "0",
+      "totalSupplyAssets": "0",
+      "totalSupplyShares": "0"
+    },
+    "metrics": {
+      "borrow_apr": 0.4191964017552,
+      "borrow_usdc": 0.0,
+      "free_usdc": 0.0,
+      "supply_apr": 0.0,
+      "supply_usdc": 0.0,
+      "util_pct": 0.0
+    },
+    "params": {
+      "collateralToken": "0x984929d8583ffEDC417F344db45870CcbdeC786D",
+      "irm": "0x66F30587FB8D4206918deb78ecA7d5eBbafD06DA",
+      "lltv_pct": 77.0,
+      "loanToken": "0xaf88d065e77c8cC2239327C5EDb3A432268e5831",
+      "oracle": "0xC749aD10f0f97644f420936D68A586EEcdB8D733"
+    }
+  },
+  "onchain_accounts": [],
+  "oracle": {
+    "address": "0xC749aD10f0f97644f420936D68A586EEcdB8D733",
+    "bytecode_present": true,
+    "error": null,
+    "implied_usdc_per_vegf_1e36": 103.889143,
+    "price_raw": "103889143000000000000000000000000000000",
+    "total_supply_implied_usdc_1e36": 1209.3300880012262
+  }
+}
