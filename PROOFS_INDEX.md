@@ -1,7 +1,9 @@
 # vEGF Collateral Proofs Archive (Arbitrum One)
 
+**Token `vEGF` (6 decimals):** `0x984929d8583ffEDC417F344db45870CcbdeC786D`
+
 Archivio pubblico delle prove collaterali settimanali (`collateral_proof_block_*.json`).
-Ogni file può essere verificato calcolando `sha256sum <file>` e confrontando l'impronta con i report pubblicati.
+Ogni file JSON può essere scaricato e verificato localmente con `sha256sum <file>` confrontando l'impronta con i report pubblicati su Telegram e X.
 
 | Block | File | SHA-256 | Archived UTC |
 |---:|---|---|---|
@@ -17,3 +19,6 @@ Ogni file può essere verificato calcolando `sha256sum <file>` e confrontando l'
 | 532052751 | [`collateral_proof_block_532052751.json`](proofs/collateral_proof_block_532052751.json) | `10adc0df211caabbea26936d78d96ac52741391f8a71c1eaeb7aba184bef6ad0` | 2026-12-10 17:46:26 UTC |
 | 532049503 | [`collateral_proof_block_532049503.json`](proofs/collateral_proof_block_532049503.json) | `b5655ba4c8db219c54dc75347921a0702f3c73cd53553bb03fac58a8ba5ee9d0` | 2026-12-10 17:46:26 UTC |
 | 532049370 | [`collateral_proof_block_532049370.json`](proofs/collateral_proof_block_532049370.json) | `7fa2b9751749154dd1729658dca02e6058960ad7b69ebf833a7d591ede31c87a` | 2026-12-10 17:46:26 UTC |
+
+---
+*Info only, not financial advice.*
