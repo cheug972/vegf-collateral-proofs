@@ -2,8 +2,8 @@
 
 **Token `vEGF` (6 decimals):** `0x984929d8583ffEDC417F344db45870CcbdeC786D`
 
-Archivio pubblico delle prove collaterali settimanali (`collateral_proof_block_*.json`).
-Ogni file JSON può essere scaricato e verificato localmente con `sha256sum <file>` confrontando l'impronta con i report pubblicati su Telegram e X.
+Public archive of weekly collateral proofs (`collateral_proof_block_*.json`).
+Each JSON file can be downloaded and verified locally with `sha256sum <file>`, matching the digest against reports published on Telegram and X.
 
 | Block | File | SHA-256 | Archived UTC |
 |---:|---|---|---|
