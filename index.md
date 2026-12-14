@@ -11,6 +11,8 @@ Each JSON file can be downloaded and verified locally with `sha256sum <file>`, m
 
 | Block | File | SHA-256 | Archived UTC |
 |---:|---|---|---|
+| 533192381 | [`collateral_proof_block_533192381.json`](proofs/collateral_proof_block_533192381.json) | `c5bb370b91ff05dd13dfcc4c2ee8d6d28710f997e313315eed77208971842728` | 2026-12-14 09:30:20 UTC |
+| 533177329 | [`collateral_proof_block_533177329.json`](proofs/collateral_proof_block_533177329.json) | `95d4b64f02f9a560454bb83ad4917f02c3e5747a8302d5398da3b3b137c4cac6` | 2026-12-14 09:30:20 UTC |
 | 532086847 | [`collateral_proof_block_532086847.json`](proofs/collateral_proof_block_532086847.json) | `1b982302af650881ca75f8b96843be203919171f5ac652887d0892ea0680e2f6` | 2026-12-10 17:46:26 UTC |
 | 532086575 | [`collateral_proof_block_532086575.json`](proofs/collateral_proof_block_532086575.json) | `1758aef2cc9b0951f92ef26ed34f35f2244d5e8f095fa46648ed4ee1d38247b6` | 2026-12-10 17:46:26 UTC |
 | 532086262 | [`collateral_proof_block_532086262.json`](proofs/collateral_proof_block_532086262.json) | `fe512b27d854348ee017c2e056fd3feee950e4cb2db1722d6602d0e123eb7433` | 2026-12-10 17:46:26 UTC |

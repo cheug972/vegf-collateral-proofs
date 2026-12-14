@@ -70,5 +70,17 @@
     "block": 532086847,
     "name": "collateral_proof_block_532086847.json",
     "sha256": "1b982302af650881ca75f8b96843be203919171f5ac652887d0892ea0680e2f6"
+  },
+  "collateral_proof_block_533177329.json": {
+    "archived_utc": "2026-12-14 09:30:20 UTC",
+    "block": 533177329,
+    "name": "collateral_proof_block_533177329.json",
+    "sha256": "95d4b64f02f9a560454bb83ad4917f02c3e5747a8302d5398da3b3b137c4cac6"
+  },
+  "collateral_proof_block_533192381.json": {
+    "archived_utc": "2026-12-14 09:30:20 UTC",
+    "block": 533192381,
+    "name": "collateral_proof_block_533192381.json",
+    "sha256": "c5bb370b91ff05dd13dfcc4c2ee8d6d28710f997e313315eed77208971842728"
   }
 }
